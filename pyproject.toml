@@ -1,0 +1,19 @@
+[project]
+name = "project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Armen Movsisyan", email = "armen.movsisyan.1988@mail.ru" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "tabulate==0.10.0",
+]
+
+[project.scripts]
+project = "project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
